@@ -10,7 +10,7 @@
 
 [https://ill-plum-jay-ring.cyclic.app/](https://ill-plum-jay-ring.cyclic.app/)
 
-![localhost_8000_](https://user-images.githubusercontent.com/112861160/225642425-ea2e029d-334c-49ad-a97f-2499e94b7585.png)
+![localhost_8000_(1920x1080)](https://user-images.githubusercontent.com/112861160/226889920-e7af40e0-28b5-4cf7-be48-0aa803b93a01.png)
 
 ## Teamleden
 ### Product owner
