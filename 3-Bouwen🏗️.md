@@ -10,5 +10,72 @@ const url = baseurl + slug
 const url_data = await fetch(baseurl + urls + '?first=300'). then((response) => response.json())
 const website_data = await fetch(baseurl + websites). then((response) => response.json())
 const data = await fetch(url). then((response) => response.json())
-
 ```
+
+## poost field
+ik heb ook een post field gemaakt waar ik een extra ding aan de api kan toevoegen. Ik vond dit best lastig om te maken & heb heb wat hulp gekregen van [Krijn Hoetmer](https://github.com/krijnhoetmer). Het ejs onderdeel dat kon ik goed maken maar het index.js onderdeel vond ik veel lastiger.
+```js
+<form method="post" action="/contact">
+    <label for="name">Maak een naam <span>(verplicht)</span></label>
+    <select id="name" name="websiteId">
+        <% website_data.websites.forEach(website=> { %>
+            <option value="<%= website.id  %>"><%= website.titel %></option>
+        <%})%>
+    </select>
+
+    <label for="name">plaats een url <span>(verplicht)</span></label>
+    <input id="name" type="url" required name="url">
+
+    <input type="submit" />
+</form>
+```
+
+Krijn heeft de code die ik moet gebruiken uit suus code gekopieerd en bij mij geplakt. Daarna moest ik uitvogelen hoe ik het moet aanpassen om het op mijn code te laten werken. Ik zie dat ik van sommige dingen moet aanpassen en het werk, maar mijn website is sloom en ik gebruik niet alles. Daarna heb ik aan krijn gevraagd waarom de redirect niet werken, het probleem is dat suus de namen volledig uitschrijft. Hierdoor werkte de code niet. Het helpt ook niet dat er in de code een mind fuck zit. 
+
+```js
+// haalt post data op
+app.post('/contact', function(req, res) {
+  console.log(req.body)
+  // TODO voor Sascha :)
+  // POST naar https://api.vervoerregio-amsterdam.fdnd.nl/api/v1/urls, de req.body
+
+  const test = baseurl + urls
+  postJson(test, req.body).then((data) => {
+    let newURL = { ... req.body }
+    console.log(JSON.stringify(data))
+    if (data.data) {
+      res.redirect('/toolboard') 
+      // TODO: squad meegeven, message meegeven
+      // TODO: Toast meegeven aan de homepagina
+    } else {
+      const errormessage = `${req.body.url}: URl bestaat al.`
+      const newdata = { error: errormessage, values: newURL }
+      
+      res.render('contact', {newdata, website_data, active: '/contact' })
+    }
+  })
+})
+
+/**
+ * postJson() is a wrapper for the experimental node fetch api. It fetches the url
+ * passed as a parameter using the POST method and the value from the body paramater
+ * as a payload. It returns the response body parsed through json.
+ * @param {*} url the api endpoint to address
+ * @param {*} body the payload to send along
+ * @returns the json response from the api endpoint
+ */
+async function postJson(url, body) {
+  return await fetch(url, {
+    method: 'post',
+    body: JSON.stringify(body),
+    headers: { 'Content-Type': 'application/json' },
+  })
+    .then((response) => response.json())
+    .catch((error) => error)
+}
+```
+
+## terug naar grid
+Ik heb bij een oude oevening geleerd hoe ik met grid werk. Ik vond het toen lastig en heb er niet meer naar omgekeken, maar ik wilde wel grid nog en keer gebruiken/leren. Bij deze website maak ik een verzamel pagina zo het lijk mij de perfecte tijd om met grid te oefenen. Ik heb een ontwerp gemaakt die ik mooi vind en ga deze na maken ([Bekijk ontwerp](https://github.com/Sascha-davidson/the-web-is-for-everyone-interactive-functionality/wiki/2-Ontwerpen-%F0%9F%8E%A8#verzamel-pagina)). personlijk vind ik dat het heel goed op de ontwerp lijkt. Ik heb wat problemen ge had met de url/dikte van de kaart maar met wat hulp van [Tom](https://github.com/tom-2810) & [Krijn](https://github.com/krijnhoetmer) is het gelukt om ze niet oneindig te laten stretchen. 
+
+
