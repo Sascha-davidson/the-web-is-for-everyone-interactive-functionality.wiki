@@ -76,6 +76,7 @@ async function postJson(url, body) {
 ```
 
 ## terug naar grid
-Ik heb bij een oude oevening geleerd hoe ik met grid werk. Ik vond het toen lastig en heb er niet meer naar omgekeken, maar ik wilde wel grid nog en keer gebruiken/leren. Bij deze website maak ik een verzamel pagina zo het lijk mij de perfecte tijd om met grid te oefenen. Ik heb een ontwerp gemaakt die ik mooi vind en ga deze na maken ([Bekijk ontwerp](https://github.com/Sascha-davidson/the-web-is-for-everyone-interactive-functionality/wiki/2-Ontwerpen-%F0%9F%8E%A8#verzamel-pagina)). personlijk vind ik dat het heel goed op de ontwerp lijkt. Ik heb wat problemen ge had met de url/dikte van de kaart maar met wat hulp van [Tom](https://github.com/tom-2810) & [Krijn](https://github.com/krijnhoetmer) is het gelukt om ze niet oneindig te laten stretchen. 
+Ik heb bij een oude oevening geleerd hoe ik met grid werk. Ik vond het toen lastig en heb er niet meer naar omgekeken, maar ik wilde wel grid nog en keer gebruiken/leren. Bij deze website maak ik een verzamel pagina zo het lijk mij de perfecte tijd om met grid te oefenen. Ik heb een ontwerp gemaakt die ik mooi vind en ga deze na maken ([Bekijk ontwerp](https://github.com/Sascha-davidson/the-web-is-for-everyone-interactive-functionality/wiki/2-Ontwerpen-%F0%9F%8E%A8#verzamel-pagina)). personlijk vind ik dat het heel goed op de ontwerp lijkt. Ik heb wat problemen ge had met de url/dikte van de kaart maar met wat hulp van [Tom](https://github.com/tom-2810) & [Krijn](https://github.com/krijnhoetmer) is het gelukt om ze niet oneindig te laten stretchen. Hier zie je hoe ze er nu uit zien
 
+<img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/227787994-07739a92-acd7-4262-a8bb-53c9f383e2e3.png">
 
