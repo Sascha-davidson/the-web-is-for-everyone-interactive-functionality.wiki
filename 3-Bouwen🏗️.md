@@ -11,6 +11,7 @@ const url_data = await fetch(baseurl + urls + '?first=300'). then((response) => 
 const website_data = await fetch(baseurl + websites). then((response) => response.json())
 const data = await fetch(url). then((response) => response.json())
 ```
+### Inspiratie van [timo](https://github.com/DikkeTimo/the-web-is-for-everyone-interactive-functionality)
 Na de vorige code review heb ik gezien dat [timo](https://github.com/DikkeTimo/the-web-is-for-everyone-interactive-functionality) het op een ander manier doet. Hij laat alle api pagina's in aan url vervolgend maakt hij een const aan dat alle elementen in de lijst worden gekoppeld aan een naam. Deze elementen doet hij in een nieuwe const zodat hij alle api pagina's inlaad met maar i const. Zo lees ik dit. Ik ga er van uit dat de `data1, data2, data3, data4 & data5` de zelfde folgorde is als in de `urls` lijst, zo ja dan zou ik het niet data 1/5 noemen maar met meer duidelijke namen. 
 ```js
 const urls = [
