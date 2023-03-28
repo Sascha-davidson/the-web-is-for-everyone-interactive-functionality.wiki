@@ -80,3 +80,5 @@ Ik heb bij een oude oevening geleerd hoe ik met grid werk. Ik vond het toen last
 
 <img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/227787994-07739a92-acd7-4262-a8bb-53c9f383e2e3.png">
 
+## dialog vs popover
+om mijn website meer Progressive Enhancement te maken heb ik gekeken naar de popover functie in html. Dit is een nieuwe functie dat elementen kan triggeren om iets te laten zien. Ik wil dit gebruiken om mijn dialog te open, maar er is een issue. Ik heb twee bronnen gelezen om de informatie te weten hoe ik het moet gebruiken (het is fantastisch). Deze bronnen zijn: [Utilitybend](https://utilitybend.com/blog/open-ui-and-the-popover-api) & [Open UI](https://open-ui.org/components/popover.research.explainer/)
