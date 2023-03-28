@@ -28,7 +28,7 @@ app.get("/", async function (request, response) {
 });
 ```
 
-## poost field
+## post field
 ik heb ook een post field gemaakt waar ik een extra ding aan de api kan toevoegen. Ik vond dit best lastig om te maken & heb heb wat hulp gekregen van [Krijn Hoetmer](https://github.com/krijnhoetmer). Het ejs onderdeel dat kon ik goed maken maar het index.js onderdeel vond ik veel lastiger.
 ```js
 <form method="post" action="/contact">
