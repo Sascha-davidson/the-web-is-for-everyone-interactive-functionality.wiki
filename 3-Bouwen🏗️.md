@@ -11,23 +11,6 @@ const url_data = await fetch(baseurl + urls + '?first=300'). then((response) => 
 const website_data = await fetch(baseurl + websites). then((response) => response.json())
 const data = await fetch(url). then((response) => response.json())
 ```
-### Inspiratie van [timo](https://github.com/DikkeTimo/the-web-is-for-everyone-interactive-functionality)
-Na de vorige code review heb ik gezien dat [timo](https://github.com/DikkeTimo/the-web-is-for-everyone-interactive-functionality) het op een ander manier doet. Hij laat alle api pagina's in aan url vervolgend maakt hij een const aan dat alle elementen in de lijst worden gekoppeld aan een naam. Deze elementen doet hij in een nieuwe const zodat hij alle api pagina's inlaad met maar i const. Zo lees ik dit. Ik ga er van uit dat de `data1, data2, data3, data4 & data5` de zelfde volgorde is als in de `urls` lijst, zo ja dan zou ik het niet data 1/5 noemen maar met meer duidelijke namen. Dit is iets dat ik voor me zelf ga uittesten. 
-```js
-const urls = [
-  [url] + "/game/943.json",
-  [url] + "/game/943/statistics.json",
-  [url] + "/facts/Player/8607.json",
-  [postUrl],
-  [apiUrl],
-];
-app.get("/", async function (request, response) {
-  const [data1, data2, data3, data4, data5] = await Promise.all(urls.map(fetchJson));
-  const data = { data1, data2, data3, data4, data5 };
-  console.log(data);
-  response.render("index", data);
-});
-```
 
 ## post field
 ik heb ook een post field gemaakt waar ik een extra ding aan de api kan toevoegen. Ik vond dit best lastig om te maken & heb heb wat hulp gekregen van [Krijn Hoetmer](https://github.com/krijnhoetmer). Het ejs onderdeel dat kon ik goed maken maar het index.js onderdeel vond ik veel lastiger.
