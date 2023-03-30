@@ -127,9 +127,12 @@ Hier ze je wat ik allemaal doe.
 ```js
 // als de activeringen functie in dialog zit voer het dan uit.
 if ("showModal" in document.createElement("dialog")) {
-  // zijn de elementen
-  const showDialog = document.getElementById("new-card-button");
+
+  // dit is de div met mijn formulier er in
   const newCard = document.getElementById("new-card");
+
+  // dit zijn de knoppen voor mijn formulier en dialog
+  const showDialog = document.getElementById("new-card-button");
   const closeBtn = document.getElementById("close");
 
   // maakt de dialog aan
