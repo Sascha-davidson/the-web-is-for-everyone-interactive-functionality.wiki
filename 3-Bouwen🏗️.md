@@ -125,7 +125,7 @@ Ik heb een feature detection moeten schrijven voor als ik iets gebruik dat nieuw
 Hier ze je wat ik allemaal doe. 
 
 ```js
-// Dit is een if statment, als het bestaat voer het dan uit
+// als de activeringen functie in dialog zit voer het dan uit.
 if ("showModal" in document.createElement("dialog")) {
   // zijn de elementen
   const showDialog = document.getElementById("new-card-button");
