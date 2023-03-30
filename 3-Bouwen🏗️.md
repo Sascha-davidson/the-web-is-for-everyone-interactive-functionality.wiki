@@ -153,7 +153,7 @@ if ("showModal" in document.createElement("dialog")) {
     event.preventDefault();
   });
 
-  // zet hidden button aan
+  // laat de button zien op de website om de dialog te sluiten
   closeBtn.hidden = false;
     // button sluit dialog
   closeBtn.addEventListener("click", () => {
