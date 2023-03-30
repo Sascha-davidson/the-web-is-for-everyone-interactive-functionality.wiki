@@ -116,3 +116,45 @@ closeBtn.addEventListener('click', () =>{
   newDialog.close()
 })
 ```
+
+## Feature detection
+Ik heb een feature detection moeten schrijven voor als ik iets gebruik dat nieuw is en niet door alle browser word gesport. Ik maak gebruik van een dialog, een dialog heeft javascript nodig om te werken. Ik heb zitten kijken naar alternatieven om dit probleem op te lossen, een van deze alternatieven is het gebruik van popover. popover is nog te nieuw om als een alternatieve te gebruiken zo ik heb ook verder zitten kijken. Het eerste idee was om een nieuwe pagina te maken waar je het formulier in kan vullen. [Krijn](https://github.com/krijnhoetmer) zij dat ik dit niet moet doen, omdat ik het dan op meerdere plekken moet onderhouden, een nieuwe route onderhouden en kan het niet onderop mijn huidige pagina? ja dat kan ook zo ik ben hier me verder gaan werken. Ik heb zitten kijken hoe de flow er uit ziet als werkende functie.
+
+<img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/228852729-807991a8-148f-4290-ac49-319aaff5390f.jpg">
+
+Hier ze je wat ik allemaal doe. 
+
+```js
+// Dit is een if statment, als het bestaat voer het dan uit
+if ("showModal" in document.createElement("dialog")) {
+  // zijn de elementen
+  const showDialog = document.getElementById("new-card-button");
+  const newCard = document.getElementById("new-card");
+  const closeBtn = document.getElementById("close");
+
+  // maakt de dialog aan
+  const newDialog = document.createElement("dialog");
+
+  // geeft de dialog css styling
+  newDialog.className = "new-card-dialog";
+  // zet new-card in mijn dialog
+  newDialog.append(newCard);
+  // plaatst mijn dialog in mijn body
+  document.body.append(newDialog);
+
+  // laat de link de dialog openen
+  showDialog.addEventListener("click", (event) => {
+    // laat de dialog openen
+    newDialog.showModal();
+    // zorcht er voor dat de link niet meer werkt
+    event.preventDefault();
+  });
+
+  // zet hidden button aan
+  closeBtn.hidden = false;
+    // button sluit dialog
+  closeBtn.addEventListener("click", () => {
+    newDialog.close();
+  });
+}
+```
