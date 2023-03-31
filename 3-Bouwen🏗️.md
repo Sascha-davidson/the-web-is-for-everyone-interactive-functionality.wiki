@@ -179,3 +179,11 @@ if ("showModal" in document.createElement("dialog")) {
   });
 }
 ```
+
+### met javascript
+
+https://user-images.githubusercontent.com/112861160/229129151-384f18ba-b06f-41b4-bd6c-ddd28583b33c.mp4
+
+### zonder javascript
+https://user-images.githubusercontent.com/112861160/229128796-316a6de9-3d6e-410e-aed6-5125fbaa7af5.mp4
+
