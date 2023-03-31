@@ -8,3 +8,17 @@ Ik heb mijn website's gecontroleerd met de volgende browsers:
 * arc
 * orion
 * brave
+
+### firefox
+In firefox moet ik `aspect-ratio: 1;` toevoegen op de knop om het te laten zien. `aspect-ratio: 1;` zorgt er voor dat de hoogte het zelfde is als de breedte en andersom. Op deze manier kan je mooie vierkanten krijgen of andere vormen zoals telefoon: 16/9.
+
+<img width="49%" alt="image" src="https://user-images.githubusercontent.com/112861160/229113352-434b6d97-c955-405f-9a19-5fed906d9ae9.png">
+<img width="49%" alt="image" src="https://user-images.githubusercontent.com/112861160/229113471-25a5ff54-bc98-4468-a019-76a99d9e0116.png">
+
+### safari
+In safari waren mijn rondjes van verwijder menu breder. Dit heb ik aangepast door `width: fit-content`. Dit zorgt er wel voor dat aspect ratio geen efect heeft omdat nu hoogte en breedte vaste waardes zijn.
+
+<img width="49%" alt="image" src="https://user-images.githubusercontent.com/112861160/229114820-b0fd4923-9478-44d2-8ded-4f5737c10dc1.png">
+<img width="49%" alt="image" src="https://user-images.githubusercontent.com/112861160/229114883-cdf89ed7-032c-47db-8bf1-0cb739e4b5a1.png">
+
+
