@@ -10,7 +10,7 @@ De knoppen van deze pagina moeten detail list openen. 1 voor create een nieuwe p
 <img width="1262" alt="image" src="https://user-images.githubusercontent.com/112861160/227622609-d5cc86d6-3589-4004-9705-45959642f8e5.png">
 <img width="1265" alt="image" src="https://user-images.githubusercontent.com/112861160/227622649-4e565111-58b4-416c-a029-eccdcd4b4734.png">
 
-## moet nog nieuw
+## moet nog veranderen/verbeteren
 Ik wil mijn checklist lijst ander en duidelijker maken ik weet nog niet hoe ik dit wil gaan maken, maar iets in deze richting
 
 <img width="1160" alt="image" src="https://user-images.githubusercontent.com/112861160/227623033-22041bc2-f4c5-4669-99b2-c462fe6c7147.png">
