@@ -10,7 +10,7 @@
 
 https://curious-baseball-cap-boa.cyclic.app/
 
-![curious-baseball-cap-boa cyclic app_](https://user-images.githubusercontent.com/112861160/230201159-9b5c454d-8b09-4f40-a672-7e8970f3c612.png)
+![curious-baseball-cap-boa cyclic app_ (1)](https://user-images.githubusercontent.com/112861160/230203231-a127ea88-e5e1-4c45-8771-a64f9959114b.png)
 
 ## Teamleden
 ### Product owner
