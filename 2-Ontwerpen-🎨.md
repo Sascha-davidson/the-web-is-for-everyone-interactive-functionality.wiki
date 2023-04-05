@@ -19,7 +19,7 @@ Ik wil mijn checklist lijst ander en duidelijker maken ik weet nog niet hoe ik d
 Ik heb voor een control flow getekend voor mijn index.js bestand. Hier bij leer ik hoe ik de flow moet tekenen en ben ik achter een opmaak gekomen. De eerste flow is de roette die de gebruiker neemt. deze roette is van index naar toolboard vanuit toolboard 1 een nieuwe kaartje maken of een kaartje openen daarna naar de checklist waar je de checklist kan invullen. Door dat ik dit heb gemaakt besef ik dat ik de checklist in een form kan doen zodat het verstuurd kan worden naar de api. Ik moet nog even kijken hoe ik dit teken.
 
 <img width="29%" alt="visite old checklist" src="https://user-images.githubusercontent.com/112861160/230075932-71d13ab3-a2f2-4f15-8cf3-dea0f12946a8.jpg">
-<img width="69%" alt="visite old checklist" src="https://user-images.githubusercontent.com/112861160/230075993-c5d594bb-3d50-44a8-969a-e27848f69514.jpg">
+<img width="69%" alt="visite old checklist" src="https://user-images.githubusercontent.com/112861160/230079078-03921772-e098-4ad0-bd83-80a55c0a4ca3.jpg">
 
 ### checklist routte
 Hier heb ik geprobeerd te roette te tekenen vanuit de toolboard naar de checklist. Ik heb de roete in twee gedaan omdat je naar 1 pagina toe gaat met 2 verschillende manieren. De eerste is dat je een bestande checklist kan openen om het aan te passen en bekijken. De andere is dat je een nieuwe checklist maakt en deze invult.
