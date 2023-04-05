@@ -13,4 +13,16 @@ De knoppen van deze pagina moeten detail list openen. 1 voor create een nieuwe p
 ## moet nog veranderen/verbeteren
 Ik wil mijn checklist lijst ander en duidelijker maken ik weet nog niet hoe ik dit wil gaan maken, maar iets in deze richting
 
-<img width="1160" alt="image" src="https://user-images.githubusercontent.com/112861160/227623033-22041bc2-f4c5-4669-99b2-c462fe6c7147.png">
+<img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/227623033-22041bc2-f4c5-4669-99b2-c462fe6c7147.png">
+
+## Control flow
+Ik heb voor een control flow getekend voor mijn index.js bestand. Hier bij leer ik hoe ik de flow moet tekenen en ben ik achter een opmaak gekomen. De eerste flow is de roette die de gebruiker neemt. deze roette is van index naar toolboard vanuit toolboard 1 een nieuwe kaartje maken of een kaartje openen daarna naar de checklist waar je de checklist kan invullen. Door dat ik dit heb gemaakt besef ik dat ik de checklist in een form kan doen zodat het verstuurd kan worden naar de api. Ik moet nog even kijken hoe ik dit teken.
+
+<img width="29%" alt="visite old checklist" src="https://user-images.githubusercontent.com/112861160/230075932-71d13ab3-a2f2-4f15-8cf3-dea0f12946a8.jpg">
+<img width="69%" alt="visite old checklist" src="https://user-images.githubusercontent.com/112861160/230075993-c5d594bb-3d50-44a8-969a-e27848f69514.jpg">
+
+### checklist routte
+Hier heb ik geprobeerd te roette te tekenen vanuit de toolboard naar de checklist. Ik heb de roete in twee gedaan omdat je naar 1 pagina toe gaat met 2 verschillende manieren. De eerste is dat je een bestande checklist kan openen om het aan te passen en bekijken. De andere is dat je een nieuwe checklist maakt en deze invult.
+
+<img width="49%" alt="visite old checklist" src="https://user-images.githubusercontent.com/112861160/230076008-57da5815-fb56-453d-9c57-70c78a996715.jpg">
+<img width="49%" alt="new checklist" src="https://user-images.githubusercontent.com/112861160/230076103-23bc88fe-83fc-4d7a-bb87-2523240e0c4f.jpg">
