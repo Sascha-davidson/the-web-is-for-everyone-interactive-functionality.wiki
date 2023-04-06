@@ -98,6 +98,14 @@ Ik heb bij een oude oevening geleerd hoe ik met grid werk. Ik vond het toen last
 
 <img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/227787994-07739a92-acd7-4262-a8bb-53c9f383e2e3.png">
 
+## string in ejs
+Ik heb zelf javascript in mijn ejs bestand gemaakt. Ik herinnerde van de presentaties vaan justus dat text een string is. Je kan van een string specifieke nummers pakken zoals de eerste 10 letters. dit heb ik gedaan op tekst die ik uit de api haal daar dat in mijn ejs dat aan te geven. Dit is iets waar ik voor mijn zelf trots op ben
+```js
+<p>
+    <%= url.createdAt.slice(0, 10) %>
+</p>
+```
+
 ## dialog vs popover 
 Ik kan dit gebruiken om mijn dialog te open, maar er is een issue. Het probleem is dat de focus anders zit. Bij een normale dialog (met js) word de focus geplaatst naar de element waar je in zet en zit je in dat element vast, maar bij de popover verwijdert de focus. Zelfs als het een dialog element is waar de popover op staat. Ik heb [Utilitybend](https://utilitybend.com/blog/open-ui-and-the-popover-api) & [Open UI](https://open-ui.org/components/popover.research.explainer/) gelezen om te kijken of het mij lukte om het te laten werken zoals ik wil maar het kan niet/nog niet. Nu is dit nog in de ontwikkeld face en kan het nog worden aangepast, maar mij lukte het niet om de fucus te zeten op mijn dialog met popover.
 
