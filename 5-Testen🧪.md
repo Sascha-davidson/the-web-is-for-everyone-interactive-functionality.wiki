@@ -21,4 +21,5 @@ In safari waren mijn rondjes van verwijder menu breder. Dit heb ik aangepast doo
 <img width="49%" alt="image" src="https://user-images.githubusercontent.com/112861160/229114820-b0fd4923-9478-44d2-8ded-4f5737c10dc1.png">
 <img width="49%" alt="image" src="https://user-images.githubusercontent.com/112861160/229114883-cdf89ed7-032c-47db-8bf1-0cb739e4b5a1.png">
 
-
+### ouder aparaat
+ik heb mijn website op een ouder apparaat willen testen, maar ik kon het niet open omdat het cyclis niet ondersteunde. Ik heb wel een vorige repo van het staties web bekeken. Deze was niet goed omdat helemaal niet werkte, zelfs functies die ondersteund zouden moeten wezen voor de versie van het apparaat. Dit is iets dat ik bij de volgende sprint beter/meer wil gaan doen.
