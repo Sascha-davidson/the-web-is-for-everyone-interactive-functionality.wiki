@@ -146,7 +146,7 @@ Ik heb een feature detection moeten schrijven voor als ik iets gebruik dat nieuw
 
 <img width="100%" alt="image" src="https://user-images.githubusercontent.com/112861160/228852729-807991a8-148f-4290-ac49-319aaff5390f.jpg">
 
-Hier ze je wat ik allemaal doe. 
+### Hier ze je wat ik allemaal doe. 
 
 ```js
 // als de activeringen functie in dialog zit voer het dan uit.
